@@ -11,7 +11,7 @@ You can play against the computer, local players or via the Internet. It is also
 {{Languages|Main_Page}}
 
 == Installation ==
-* [[Installation:Download|Download]]: Which file to download
+* [[Download|Download]]: Which file to download
 * [[Installation:Install|Installation]]: What happens during installation
 * [[Installation:AutoUpdate|User files]]: Which files are needed additionally
 * [[Installation:Licence|License]]: About license GNU GPL v3
